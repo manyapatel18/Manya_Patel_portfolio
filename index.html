@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Manya Patel | Portfolio</title>
+  <meta name="description" content="Portfolio of Manya Patel, a Computer Engineering student specializing in Web Development, UI/UX Design, and App Prototypes.">
+  <meta name="keywords" content="Manya Patel, Web Developer, UI/UX Designer, Portfolio, App Design, Computer Engineering">
+  <meta name="author" content="Manya Patel">
+
+  <!-- Open Graph (Social Sharing) -->
+  <meta property="og:title" content="Manya Patel | Portfolio">
+  <meta property="og:description" content="Computer Engineering student passionate about web development, UI/UX, and app design.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="ELEMENTS/logo.jpg">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Header -->
+  <header id="header">
+    <div class="container">
+      <nav role="navigation" class="navbar">
+        <img src="ELEMENTS/logo.jpg" class="logo" alt="Manya Patel Logo">
+        <ul class="nav-links">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Projects</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+      </nav>
+
+      <div class="header-text">
+        <p>Diploma Student</p>
+        <h1>Hey, I am <span>Manya</span> Patel<br>From India</h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container row">
+      <div class="about-col-1">
+        <img src="ELEMENTS/IMG_6511.JPEG" alt="Portrait of Manya Patel" loading="lazy">
+      </div>
+      <div class="about-col-2">
+        <h2 class="sub-title">About Me</h2>
+        <p>
+          I am a dedicated and curious Computer Engineering student at Maharaja Sayajirao University, Polytechnic Vadodara,
+          with an excellent academic record, including 99.13 percentile in 10th grade and a 9.4 CGPA average up to the 4th semester.
+          Over the past two years, I have built strong fundamentals in programming, data structures, problem-solving,
+          analytical thinking, and web development. I aspire to pursue a Bachelor's degree in the USA to further strengthen
+          my technical expertise and contribute to innovative solutions in computer science.
+        </p>
+
+        <div class="tab-titles">
+          <button class="tab-links active-link" onclick="opentab('skills', event)">Skills</button>
+          <button class="tab-links" onclick="opentab('experience', event)">Experience</button>
+          <button class="tab-links" onclick="opentab('education', event)">Education</button>
+        </div>
+
+        <div class="tab-contents active-tab" id="skills">
+          <ul>
+            <li><span>Programming Languages :</span> C, C+ +, Java, Python</li>
+            <li><span>Web Development :</span> HTML, CSS, JavaScript, PHP</li>
+            <li><span>Software Tools :</span> Microsoft Office, Visual Studio</li>
+            <li><span>Operating Systems :</span> Windows, Linux</li>
+            <li><span>Database & Tools :</span>  MySQL</li>
+            <li><span>Graphic Design : </span>  Adobe Photoshop, Adobe Illustrator, Coreldraw</li>
+            <li><span>Motion Graphics & Video : </span>  Adobe After Effects, Adobe Premiere Pro</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="experience">
+          <ul>
+            <li><span>Volunteer, White Lily Events</span> Contributed to the successful execution of events by supporting management and coordination activities. Assisted with logistics, scheduling, and on-site arrangements.
+Worked collaboratively with team members to ensure smooth event operations. Strengthening organizational, communication, teamwork, and time-management skills.</li>
+            <li><span>Intern, Stellar Concept, Vadodara</span> Contributed to creative and event management projects at a multimedia and design agency specializing in 2D/3D animation, projection mapping, VR/AR, and branding solutions.
+Collaborated with professionals to ensure smooth project execution.
+Gained hands-on experience inmultimedia design, teamwork , creativity, and communication.</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="education">
+          <ul>
+            <li><span>2023</span> — SSC from Auxilium Convent High School</li>
+            <li><span>2023–2026</span> — Diploma from Maharaja Sayajirao University of Baroda</li>
+            <li><span>2026 Onwards</span> — Seeking Bachelor's in USA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2 class="sub-title">My Projects</h2>
+      <div class="services-list">
+        <div class="service-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and developed a responsive portfolio webpage using HTML, CSS, and JavaScript to showcase skills, projects, and achievements with on interactive user interface.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-crop-simple"></i>
+          <h3>Bank Management System (C)</h3>
+          <p>Built a simple console—based application to perform basic banking operations such as account creation, deposit, withdrawal, and balance inquiry.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-rocket"></i>
+          <h3>Wedding Branding & Motion Design (Adobe After Effects)</h3>
+          <p>Created a wedding project with custom 3D logo animations, bright color palettes, and smooth transitions. Utilized keyframe animation, motion graphics, and color grading to deliver on engaging and festive visual experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="sub-title">My Work</h2>
+      <div class="work-list">
+        <div class="work">
+          <img src="ELEMENTS/istockphoto-1430327578-612x612.jpg" alt="Social Media App Design" loading="lazy">
+          <div class="layer">
+            <h3>Wedding Branding & Motion Design (Adobe After Effects)</h3>
+            <p>Created a wedding project with custom 3D logo animations, bright color palettes, and smooth transitions. Utilized keyframe animation, motion graphics, and color grading to deliver on engaging and festive visual experience.</p>
+          </div>
+        </div>
+        <div class="work">
+          <img src="ELEMENTS/istockphoto-1450969750-612x612.jpg" alt="Music App Design" loading="lazy">
+          <div class="layer">
+            <h3>Corporate Event Design (Adobe Photoshop)</h3>
+            <p>Designed creative event visuals for Suzuki's “e VITARA” global EV launch, inaugurated by Hon'ble Prime Minister Narendra Modi. Developed impactful designs and graphics highlighting India‘s historic leap in green mobility.</p>
+          </div>
+        </div>
+        <div class="work">
+          <img src="ELEMENTS/pexels-mizunokozuki-12899158.jpg" alt="E-commerce App Design" loading="lazy">
+          <div class="layer">
+            <h3>Ganesh Chaturthi Mandap content design(Photoshop & After Effects) </h3>
+            <p>Developed creative graphics and animated content for the Ganesh Chaturthi celebrations at Manjalpur Cha Raja, Vadodara, enhancing the festive experience with motion graphics and thematic designs.</p>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">View More</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container row">
+      <div class="contact-left">
+        <h2 class="sub-title">Contact Me</h2>
+        <p><i class="fa-solid fa-paper-plane"></i> manyapatel1812@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 6351911812</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/manya.patel.125760" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/manyaaa_patel?igsh=ZHA4ZWplODljbXhh" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/manya-patel-983754285/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/manyapatel18" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <a href="ELEMENTS/Resume.pdf" download class="btn btn2">Download CV</a>
+      </div>
+
+      <div class="contact-right">
+        <form name="submit-to-google-sheet">
+          <input type="text" name="Name" placeholder="Your Name" required>
+          <input type="email" name="Email" placeholder="Your Email" required>
+          <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+        <span id="msg"></span>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 — Manya Patel</p>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script>
+    // Tab switcher
+    const tablinks = document.getElementsByClassName("tab-links");
+    const tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname, event) {
+      for (let tablink of tablinks) {
+        tablink.classList.remove("active-link");
+      }
+      for (let tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+
+    // Responsive Navbar
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("show");
+    });
+
+    // Google Sheets Form Submission
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwIExH41Kn-IBcBoTE11mVcZ9A_VOdEPY--fOlmGx42VbEjBk0FxrfGmCeEyukhvp18/exec';
+    const form = document.forms['submit-to-google-sheet'];
+    const msg = document.getElementById("msg");
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(() => {
+          msg.innerHTML = "✅ Message sent successfully!";
+          setTimeout(() => msg.innerHTML = "", 5000);
+          form.reset();
+        })
+        .catch(error => {
+          msg.innerHTML = "❌ Error: " + error.message;
+        });
+    });
+  </script>
+
+</body>
+</html>
